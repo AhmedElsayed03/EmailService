@@ -1,0 +1,201 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\aelsa\\AppData\\Roaming\\Microsoft\\UserSecrets\\c278329f-9005-482c-b3c0-06813874b979\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\interfaces\\sendgridemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\interfaces\\sendgridemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\interfaces\\mailkitemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\interfaces\\mailkitemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\sendgridsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\sendgridsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\dtos\\emailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\dtos\\emailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\email-task.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\email-task.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|c:\\users\\aelsa\\onedrive\\desktop\\email-task\\email-task\\email-task\\controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B4F5B02-542C-49A4-85FC-C2C5A9726DC4}|email-task\\email-task.csproj|solutionrelative:email-task\\controllers\\emailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\aelsa\\AppData\\Roaming\\Microsoft\\UserSecrets\\c278329f-9005-482c-b3c0-06813874b979\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\c278329f-9005-482c-b3c0-06813874b979\\secrets.json",
+              "ToolTip": "C:\\Users\\aelsa\\AppData\\Roaming\\Microsoft\\UserSecrets\\c278329f-9005-482c-b3c0-06813874b979\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\c278329f-9005-482c-b3c0-06813874b979\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-27T11:11:13.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "email-task.http",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\email-task.http",
+              "RelativeDocumentMoniker": "email-task\\email-task.http",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\email-task.http",
+              "RelativeToolTip": "email-task\\email-task.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-27T10:11:04.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SendGridEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Interfaces\\SendGridEmailService.cs",
+              "RelativeDocumentMoniker": "email-task\\Interfaces\\SendGridEmailService.cs",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Interfaces\\SendGridEmailService.cs",
+              "RelativeToolTip": "email-task\\Interfaces\\SendGridEmailService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:52:47.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SendGridSettings.cs",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\SendGridSettings.cs",
+              "RelativeDocumentMoniker": "email-task\\SendGridSettings.cs",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\SendGridSettings.cs",
+              "RelativeToolTip": "email-task\\SendGridSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:51:54.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MailKitEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Interfaces\\MailKitEmailService.cs",
+              "RelativeDocumentMoniker": "email-task\\Interfaces\\MailKitEmailService.cs",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Interfaces\\MailKitEmailService.cs",
+              "RelativeToolTip": "email-task\\Interfaces\\MailKitEmailService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAApwB8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T23:23:48.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "email-task\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "email-task\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T23:23:18.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SmtpSettings.cs",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\SmtpSettings.cs",
+              "RelativeDocumentMoniker": "email-task\\SmtpSettings.cs",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\SmtpSettings.cs",
+              "RelativeToolTip": "email-task\\SmtpSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T23:21:09.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\appsettings.json",
+              "RelativeDocumentMoniker": "email-task\\appsettings.json",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\appsettings.json",
+              "RelativeToolTip": "email-task\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-26T23:20:11.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Program.cs",
+              "RelativeDocumentMoniker": "email-task\\Program.cs",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Program.cs",
+              "RelativeToolTip": "email-task\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T17:52:52.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmailRequest.cs",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\DTOs\\EmailRequest.cs",
+              "RelativeDocumentMoniker": "email-task\\DTOs\\EmailRequest.cs",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\DTOs\\EmailRequest.cs",
+              "RelativeToolTip": "email-task\\DTOs\\EmailRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T09:55:28.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmailController.cs",
+              "DocumentMoniker": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Controllers\\EmailController.cs",
+              "RelativeDocumentMoniker": "email-task\\Controllers\\EmailController.cs",
+              "ToolTip": "C:\\Users\\aelsa\\OneDrive\\Desktop\\email-task\\email-task\\email-task\\Controllers\\EmailController.cs",
+              "RelativeToolTip": "email-task\\Controllers\\EmailController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T23:27:00.313Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

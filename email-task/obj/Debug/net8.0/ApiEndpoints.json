@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "email_task.Controllers.EmailController",
+    "Method": "Send",
+    "RelativePath": "api/Email/send-grid",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "email_task.DTOs.EmailRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "email_task.Controllers.EmailController",
+    "Method": "SendTest",
+    "RelativePath": "api/Email/send-smtp",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
